@@ -1,12 +1,12 @@
 ```python
-get_review_data(filename, start, end)
+def get_review_data(filename, start, end)
 ```
 Input:
 
 Output:
 
 ```python
-get_word_embedding(filename, start_train, end_train)
+def get_word_embedding(filename, start_train, end_train)
 ```
 Input:
 

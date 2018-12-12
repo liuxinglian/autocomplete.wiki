@@ -87,7 +87,7 @@ output:
 ***
 
 ```python
-train_nn(model, sess, saver, input_ph, word_ph, loss, train_op, inputs, true_words, batch_size, training, num_epoch, save_path)
+def train_nn(model, sess, saver, input_ph, word_ph, loss, train_op, inputs, true_words, batch_size, training, num_epoch, save_path)
 ```
 
 description:

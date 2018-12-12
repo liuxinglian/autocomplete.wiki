@@ -5,17 +5,20 @@ Using nltk package to generate a Markovian language model for prediction.
 n = {2,3,4} will be the hyperparameter set we choose from, based on Rada's advice.
 
 ```python
-class word_prob
+class word_prob:
 ```
   * Simply a wrapper that includes a word and its probability to appear in context.
   * Compatible to python compare functions.
 
+```python
 class Language_Model:
-    A language model that holds the training data and generates prediction based on previous words.
-    Utilized Dynamic Programming to accelerate the speed.
-    member function:
-    predict(self, prev_words, topn=10):
-        '''
+```
+  * A language model that holds the training data and generates prediction based on previous words.
+  * Utilized Dynamic Programming to accelerate the speed.
+  * Member functions:
+    ```python
+    def predict(self, prev_words, topn=10):
+        """
         Generate topn predictions given the prev_words.
         Input:
             prev_words: a list of strings, each of string is a word
@@ -23,29 +26,42 @@ class Language_Model:
         Output:
             a list of words, in decending order of their probability to appear
             given prev_words
-        '''
-functions:
-sentence_concat(sentences):
-    '''
+        """
+    ```
+
+Other functions in the script:
+```python
+def sentence_concat(sentences):
+    """
     This is a helper function that concat a list of sentences into one sentence.
     Input: 
         sentences, which is a list of list of strings, each string represents a word
     Output:
         sentences, which is a list of strings, each string represents a word
-    '''
-ngram_train(filename, start_train, end_train, n):
-    '''
+    """
+```
+
+```python
+def ngram_train(filename, start_train, end_train, n):
+    """
     Generates the language model with the given parameters.
     Input: filename of the corpus, start and end index.
     Output: a language model instance
-    '''
-ngram_test(filename, start_test, end_test, n):
+    """
+```
+   
+```python
+def ngram_test(filename, start_test, end_test, n):
     """
     Generates the test inputs with the given filename and length.
     Input: filename of the corpus, start and end index.
     Output: a list of tuple of strings, each tuple represents an ngram.
             The last word of the ngram will be the label, and the other words will be training inputs
     """
+```
+    
+    
+    
 get_prediction(lm, test_ngrams, topn=10):
     """
     Generates the predictions, given the language model and the test inputs.

@@ -1,7 +1,7 @@
 ```python
 def prepare_input_for_nn(model, sentences, stars, reverse=False)
 ```
-input: \
+input parameters: \
 model: the trained word2Vec model for converting words to embedded vectors.
 
 sentences: a list of list of tokens, where each list consists of tokens from one review.

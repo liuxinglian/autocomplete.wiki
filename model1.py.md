@@ -4,9 +4,12 @@ Using nltk package to generate a Markovian language model for prediction.
 
 n = {2,3,4} will be the hyperparameter set we choose from, based on Rada's advice.
 
-class word_prob:
-    Simply a wrapper that includes a word and its probability to appear in context.
-    Compatible to python compare functions.
+```python
+class word_prob
+```
+  * Simply a wrapper that includes a word and its probability to appear in context.
+  * Compatible to python compare functions.
+
 class Language_Model:
     A language model that holds the training data and generates prediction based on previous words.
     Utilized Dynamic Programming to accelerate the speed.

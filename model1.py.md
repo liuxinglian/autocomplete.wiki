@@ -51,9 +51,24 @@ get_prediction(lm, test_ngrams, topn=10):
     Output: test_true_words, test_pred_words. test_true_words is the list of labels, and test_pred_words is the list of 
             predictions.
     """
-def get_accuracy(true_words, pred_words, topn=10):
+get_accuracy(true_words, pred_words, topn=10):
     '''
     Generates the top-n accuracy given the ground truth and predictions.
     Input: true_words, pred_words are the ground truth and our predictions respectively.
           topn is a number that controls how many numbers we want to generate for each word.
+    Output: The top-n accuracy given the predictions and the ground truth.
+    '''
+
+get_esaved(true_words, pred_words, topn=1):
+    '''
+    This function evaluates the model by calculating the eSaved as defined in checkpoint2.
+    It use a different implementation from the dict_filter, as here we don't have a word2vec model.
+    Inputs:
+        model: the word2vec model pre-calculated
+        true_words: the true words in the original text
+        pred_words: the word vecs produced by the model
+        topn: the number of nearest neighbours to be evaluated as correct, default to 1
+        cons: the number of nearest neighbours to be considered, default to 20
+    Output:
+    The average eSaved.
     '''

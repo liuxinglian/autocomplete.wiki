@@ -5,6 +5,9 @@ Project structure:
 ```
 autocomplete
 ├── dict_filter.py
+├── model1
+│   ├── model1_config.py
+│   └── model1.py
 ├── model2
 │   ├── model2_config.py
 │   └── model2.py

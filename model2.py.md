@@ -1,6 +1,9 @@
 ```python
 def prepare_input_for_nn(model, sentences, stars, reverse=False)
 ```
+
+This function prepares the inputs for neural network and outputs the ground truth word vectors.
+
 input parameters: 
 
 1. model: the trained word2Vec model for converting words to embedded vectors.

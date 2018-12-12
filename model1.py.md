@@ -80,7 +80,7 @@ def get_accuracy(true_words, pred_words, topn=10):
     '''
     Generates the top-n accuracy given the ground truth and predictions.
     Input: true_words, pred_words are the ground truth and our predictions respectively.
-           topn is a number that controls how many numbers we want to generate for each word.
+           topn controls how many predictions we want to generate for each word.
     Output: The top-n accuracy given the predictions and the ground truth.
     '''
 ```

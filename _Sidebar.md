@@ -1,4 +1,7 @@
 [Home](https://github.com/liuxinglian/autocomplete/wiki)
+* model1
+  * [model1.py](https://github.com/liuxinglian/autocomplete/wiki/model1.py)
+  * [model1_config.py](https://github.com/liuxinglian/autocomplete/wiki/model1_config.py)
 * model2
   * [model2.py](https://github.com/liuxinglian/autocomplete/wiki/model2.py)
   * [model2_config.py](https://github.com/liuxinglian/autocomplete/wiki/model2_config.py)

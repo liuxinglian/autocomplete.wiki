@@ -4,7 +4,7 @@ def prepare_input_for_nn(model, sentences, stars, reverse=False)
 
 description:
 
-This function prepares the inputs for neural network and outputs the ground truth word vectors.
+   This function prepares the inputs for neural network and outputs the ground truth word vectors.
 
 input parameters: 
 

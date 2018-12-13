@@ -1,7 +1,7 @@
 ```python
 def main()
     description: you can tune all the parameters here.
-    parameters tuneable: filename, if_pretrained, n_steps, reverse, n_neurons, batch_size, cpu_or_gpu, cell_ty, n_layers, if_bidirect, if_attention, choose_n, mode_
+    **parameters tuneable**: filename, if_pretrained, n_steps, reverse, n_neurons, batch_size, cpu_or_gpu, cell_ty, n_layers, if_bidirect, if_attention, choose_n, mode_
 
 def get_rnn_cell(att, typ, platform, **kwargs)
     This function returns different types of RNN cells.

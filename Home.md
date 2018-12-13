@@ -2,9 +2,9 @@ This is the documentation for this project.
 
 Project structure:
 
-```
+```shell
 autocomplete
-├── dict_filter.py
+├── README.md
 ├── model1
 │   ├── model1_config.py
 │   └── model1.py
@@ -12,11 +12,12 @@ autocomplete
 │   ├── model2_config.py
 │   └── model2.py
 ├── model3
-│   ├── model3_config.py
-│   └── model3_star.py
+│   └── model3.py
+├── dict_filter.py
 ├── prep_data.py
-├── README.md
 ├── split_by_star.py
+├── split_data.py
 ├── system_config.py
-└── yelp_academic_dataset_review.json
+├── large_dataset_12000.json
+└── small_dataset_1200.json
 ```

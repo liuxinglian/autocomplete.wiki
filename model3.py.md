@@ -23,7 +23,7 @@ def prepare_input_for_nn(model, sentences, n_steps, stars, reverse=False, traini
 	4. stars: a list of integer from 1 to 5, representing the user rating for each review.
 	5. reverse: a boolean parameter indicating the direction of the decrease of weight for calculating weight sum. If true, the furthest word has the largest weight; if false, the closest word has the largest weight.
 	6. training: whether the output is used for training or not
-outputs:
+    outputs:
 	1. A dataset of inputs(reviews), true_words(labels), sequence length, stars list
 
 def build_nn(n_layers, xpu, cell_type, training, stars, input_ph, n_steps, n_inputs, n_neurons, seq_length_ph, out_size=100, keep_prob=0.5, bidirection=False, attention=False, mode="")
@@ -103,7 +103,7 @@ def get_prediction(seq_length_ph, training, model, nn_model, test_sentences, sta
 	2. test_pred_words: the predicted embedded vectors.
 
 def get_accuracy(model, true_words, pred_words, topn=10)
-description: This function calculates the accuracy.
+    description: This function calculates the accuracy.
     input parameters:
 	1. model: word2Vec model.
 	2. true_words: he ground true embedded vectors.
